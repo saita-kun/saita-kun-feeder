@@ -9,7 +9,7 @@
 <!-- oss-block:definition v1 -->
 saita-kun-feeder is a free, open-source (Apache-2.0) GitHub template repository that delivers newly published Japanese subsidy programs (*hojokin*) — matched against your own company profile — to the channel you already use (Slack, email, LINE, and so on).
 
-It consumes the saita-kun open subsidy data feed (over 12,000 subsidy, grant, loan and other programs nationwide, updated daily, CDLA-Permissive-2.0) and runs on GitHub Actions or your own cron. No server, no database, no API key.
+It consumes the saita-kun open subsidy data feed (over 12,000 records on subsidies, grants, loans and other programs nationwide, updated daily, CDLA-Permissive-2.0) and runs on GitHub Actions or your own cron. No server, no database, no API key. If you only need the data, you can [download it without this kit](#using-only-the-data).
 
 Matching runs entirely on your side (your repository, your CI, your machine). Your company profile is never sent to the maintainer, and the kit collects no telemetry.
 
@@ -45,9 +45,20 @@ If your AI cannot open the URL, open it in your browser yourself and paste the c
 
 To pin a version, use a tag or commit id in the URL, for example `https://raw.githubusercontent.com/saita-kun/saita-kun-feeder/v1.0.0/docs/ai-agent-guide.md`. The default is the latest `main`.
 
+## Using only the data
+
+You can download the subsidy data as JSON without this kit. It is free, with no registration and no API key. You can use it for research, AI agents, search, and commercial services.
+
+| Data | Contents | Where |
+|---|---|---|
+| Open dataset | About 9,200 subsidies, grants, loans and other programs open for applications (as of December 2026), as one file or one file per prefecture | [Overview](https://www.subsidy-support.tech/data), [all records (JSON)](https://www.subsidy-support.tech/data/subsidies/all), [JSON index](https://www.subsidy-support.tech/data/subsidies) |
+| Open data feed | The data this kit uses: over 12,000 records. It also includes pages that the open dataset leaves out, such as program lists, application forms and reports | [meta.json](https://www.subsidy-support.tech/feed/v1/meta.json), [contract](docs/design/feed-contract-v1.md) |
+
+Both are updated daily and licensed under CDLA-Permissive-2.0. The records are in Japanese. Please credit "サイタくん (www.subsidy-support.tech)" when you use the data. If you redistribute the data, include the [license text](https://cdla.dev/permissive-2-0/).
+
 ## Terms of use (important)
 
-- **Self-use only.** The kit is for a business owner receiving subsidy information for their own company. Use by intermediaries — support organizations, application agents, consultants — to deliver or re-deliver to their clients is prohibited by [TERMS.md](TERMS.md) §2.
+- **Self-use only.** The kit is for a business owner receiving subsidy information for their own company. Use by intermediaries — support organizations, application agents, consultants — to deliver or re-deliver to their clients is prohibited by [TERMS.md](TERMS.md) §2. This limit applies to the kit, not to [the data itself](#using-only-the-data).
 - One repository holds one company profile, and that repository must be private ([TERMS.md](TERMS.md) §5).
 - What you receive is a list of **match candidates**, not a determination of eligibility. Always confirm eligibility against the official call-for-applications documents.
 
