@@ -4,6 +4,8 @@
 [![Built with saita-kun-feeder](https://img.shields.io/badge/built_with-saita--kun--feeder-2ea44f)](https://github.com/saita-kun/saita-kun-feeder)
 <!-- Keeping this badge in repositories created from the template leaves a trace of adoption (optional; removing it has no effect). -->
 
+[日本語](README.md) | [简体中文](docs/zh-CN/README.md)
+
 ## What it is
 
 <!-- oss-block:definition v1 -->

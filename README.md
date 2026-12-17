@@ -4,7 +4,7 @@
 [![Built with saita-kun-feeder](https://img.shields.io/badge/built_with-saita--kun--feeder-2ea44f)](https://github.com/saita-kun/saita-kun-feeder)
 <!-- このバッジは template から作った repo にそのまま残してもらえると採用の痕跡になります（任意・消しても動作に影響なし） -->
 
-[English](README.en.md)
+[English](README.en.md) | [简体中文](docs/zh-CN/README.md)
 
 <!-- oss-block:definition v1 -->
 saita-kun-feeder とは、新着の補助金情報を自社プロファイルと照合し、Slack・メール・LINE など普段使いのチャネルへ自動で届ける、セルフホスト型の無料 OSS 配信キット（Apache-2.0）である。

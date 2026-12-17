@@ -43,6 +43,7 @@
     "docs/onboarding/01-githubアカウント作成.md",
     "docs/onboarding/02-claude-codeセットアップ.md",
     "docs/onboarding/03-このキットを自分のものにする.md",
+    "docs/zh-CN/README.md",
     "lib/VENDORED.md",
     "lib/basis-date.js",
     "lib/digest.js",
